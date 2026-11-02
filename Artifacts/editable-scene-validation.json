@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "command": "script eval",
+    "parameters": {
+      "code": "UnityEditor.SceneManagement.EditorSceneManager.OpenScene(\"Assets/Helheim/Scenes/Helheim.unity\"); var g=UnityEngine.Object.FindFirstObjectByType<Helheim.HelheimGame>(); var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene(); var all=System.Linq.Enumerable.ToArray(System.Linq.Enumerable.SelectMany(scene.GetRootGameObjects(), r=>r.GetComponentsInChildren<UnityEngine.Transform>(true))); var enemies=UnityEngine.Object.FindObjectsByType<Helheim.Wraith>(UnityEngine.FindObjectsSortMode.None); var relics=UnityEngine.Object.FindObjectsByType<Helheim.Relic>(UnityEngine.FindObjectsSortMode.None); var hud=UnityEngine.Object.FindFirstObjectByType<Helheim.HelheimHUD>(); return new { authored=g.IsSceneAuthored, roots=System.Linq.Enumerable.ToArray(System.Linq.Enumerable.Select(scene.GetRootGameObjects(), r=>r.name)), objects=all.Length, missingScripts=System.Linq.Enumerable.Sum(all,t=>UnityEditor.GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(t.gameObject)), enemies=enemies.Length, relics=relics.Length, prefabs=System.Linq.Enumerable.Count(enemies,e=>UnityEditor.PrefabUtility.IsPartOfPrefabInstance(e)) + System.Linq.Enumerable.Count(relics,r=>UnityEditor.PrefabUtility.IsPartOfPrefabInstance(r)), hudWired=hud.stats && hud.bell && hud.ending && hud.endPanel, fontAsset=UnityEditor.AssetDatabase.GetAssetPath(hud.stats.font), cameraFollow=g.View.GetComponent<Helheim.FollowCamera>().Target == g.Player.transform };"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": {
+        "authored": true,
+        "roots": [
+          "Main Camera",
+          "Environment",
+          "Player",
+          "UI - Helheim HUD",
+          "Systems",
+          "Enemies",
+          "Interactables",
+          "Lighting",
+          "Gameplay Areas"
+        ],
+        "objects": 530,
+        "missingScripts": 0,
+        "enemies": 7,
+        "relics": 11,
+        "prefabs": 18,
+        "hudWired": true,
+        "fontAsset": "Assets/Helheim/Art/HelheimFont.asset",
+        "cameraFollow": true
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\owner\\Documents\\ChatGPT\\GameProject_EOH\\EchoOfHelheim"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

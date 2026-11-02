@@ -1,0 +1,1 @@
+All Helheim runtime and editor C# sources compiled against installed Unity assemblies.

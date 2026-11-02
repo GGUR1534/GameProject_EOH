@@ -1,0 +1,10 @@
+PASS Default preserves authored maximum and shows settings at title
+PASS Minus changes saved volume and actual AudioSource gain
+PASS M mutes source and updates visible status
+PASS Volume adjustment retains mute preference
+PASS Volume clamps at maximum
+PASS Volume clamps at silence
+PASS Gameplay ignores settings hotkeys and hides settings label
+PASS Paused settings remain interactive at zero time scale
+PASS New scene instance restores saved volume and mute
+PASS Both preferences written to persistent storage

@@ -1,0 +1,35 @@
+PASS Seven enemies spawned in three reaches
+PASS All required relics spawned
+PASS Locked frost altar explains missing rune prerequisite
+PASS Distant fire does not replace local guidance or solve puzzle
+PASS W input moves the actual CharacterController: 2 -> 3.947469
+PASS Three fixed souls are collectable through proximity interaction
+PASS Wrong rune order does not grant a shard
+PASS Revealed rune sequence grants first shard
+PASS Upgrade spends souls and opens collision gate
+PASS Digit 2 selects unlocked frost
+PASS Wet enemy freezes and one strike shatters it
+PASS Unfrozen channel returns player to bank
+PASS Frost creates a traversable bridge
+PASS Expired bridge safely returns player to bank: (0.00, 0.98, 30.00) ice=False
+PASS Far bank grants second shard
+PASS Second altar shows missing soul cost
+PASS Two shards cannot bypass fire puzzle
+PASS Sealed ember shard cannot be collected
+PASS Guaranteed far-bank souls unlock fire
+PASS Digit 3 selects fire
+PASS Fire at outer edge burns actual barrier without solving braziers
+PASS Both fire braziers unlock shard
+PASS Solved puzzle directs player to collect the ember shard
+PASS Already-lit brazier does not repeat puzzle notification
+PASS Ember shard grants exactly one key
+PASS Fire strike bursts locally without chain detonation
+PASS Frost overwrites fire
+PASS Fire overwrites freeze instead of shattering
+PASS Fire mark expires
+PASS Shrine cannot be used twice
+PASS Gate activation starts danger without immediate victory
+PASS Walking into active gate wins
+PASS Restart rebuilds enemies and resets progression
+PASS Death ends the run
+PASS Restart after death restores health

@@ -1,0 +1,9 @@
+PASS Saved vine barrier blocks sight and melee ray
+PASS Actual player melee cannot hit through vines
+PASS Noise investigation stops at vines without seeing or striking through them
+PASS Fire blast cannot damage through vine barrier
+PASS Burning saved vines immediately opens line of sight
+PASS Enemy resumes real attacks after vines burn
+PASS Frost seal also blocks combat ray
+PASS Swept movement prevents crossing thin seal in a large step
+PASS Wet trigger areas do not block combat

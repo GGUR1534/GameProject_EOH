@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "verifiedFiles": 166,
+  "zipHashVerified": true,
+  "extractedPath": "C:\\Users\\owner\\Documents\\ChatGPT\\GameProject_EOH\\Artifacts\\PackageChecks\\dbd3608607544038a9c1f05ee7fc9ee5",
+  "startupTest": "Process alive after 12 seconds; engine, graphics and input initialized; no matched startup exceptions",
+  "startupLog": "C:\\Users\\owner\\Documents\\ChatGPT\\GameProject_EOH\\Artifacts\\PackageChecks\\dbd3608607544038a9c1f05ee7fc9ee5\\startup.log"
+}

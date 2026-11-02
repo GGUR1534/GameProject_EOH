@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "result": "Succeeded",
+  "platform": "StandaloneWindows64",
+  "outputPath": "C:/Users/owner/Documents/ChatGPT/GameProject_EOH/EchoOfHelheim/Builds/Windows/EchoOfHelheim.exe",
+  "totalSizeBytes": 100619242,
+  "buildTimeMs": 49546,
+  "totalWarnings": 0,
+  "totalErrors": 0
+}

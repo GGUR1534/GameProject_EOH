@@ -1,0 +1,10 @@
+PASS AI windup displays both authored rings
+PASS Fixed boundary matches damage radius; charge starts inside
+PASS Charge advances with actual windup time
+PASS Leaving telegraphed radius avoids real AI strike
+PASS Resonance cancels attack and telegraph
+PASS Real strike damages player and shows guard feedback
+PASS Guard prevents repeated damage
+PASS Guard marker expires with invulnerability
+PASS Enemy health caption updates after hit
+PASS Damage resumes after guard ends

@@ -1,0 +1,27 @@
+PASS: Locked frost cannot ring or spend cooldown
+PASS: Resonance adds echo
+PASS: Cooldown prevents duplicate echo
+PASS: Alert boundary at 40
+PASS: Upgrade requires both resources
+PASS: Key alone cannot upgrade
+PASS: Upgrade consumes souls but retains progress key
+PASS: Upgrade cannot charge twice
+PASS: Switching bell does not bypass shared cooldown
+PASS: Unlocked frost can ring
+PASS: Danger begins at 80
+PASS: At echo cap required puzzles remain possible
+PASS: Purification reduces echo and restores health
+PASS: One shard cannot open final gate
+PASS: Two shards cannot skip fire puzzle
+PASS: Locked fire cannot ring
+PASS: Fire upgrade requires souls
+PASS: Second upgrade spends three souls
+PASS: Second upgrade cannot charge twice
+PASS: Fire shares frost cooldown
+PASS: Three shards and fire open gate
+PASS: Portal passage wins
+PASS: No actions after victory
+PASS: Death clamps health
+PASS: Cannot revive via shrine after death
+PASS: Restart has clean progression
+26 rule checks passed.

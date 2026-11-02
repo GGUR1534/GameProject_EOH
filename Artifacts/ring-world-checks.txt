@@ -1,0 +1,18 @@
+PASS Flat foundation keeps player grounded in sanctuary
+PASS Saved enemies and relics survive new scene
+PASS Sanctuary starts free of enemies
+PASS Three region entrances surround central hub
+PASS Saved pixel presentation and pointer mapping are linked
+PASS Actual controller walks from sanctuary into ruins
+PASS Frost seal blocks channel entrance before upgrade
+PASS Vines block ember entrance before fire
+PASS Ruins provide guaranteed first upgrade resources
+PASS Sanctuary altar unlocks channel gate
+PASS Actual controller passes opened channel entrance
+PASS Rotated water and ice detection match crossing
+PASS Actual controller crosses rotated ice bridge
+PASS Far-bank rewards unlock fire at sanctuary
+PASS Fire burns rotated vines and controller enters ember region
+PASS Both braziers unlock final regional shard
+PASS Three regional shards enable sanctuary escape
+PASS Restart reloads new ring scene with clean progression

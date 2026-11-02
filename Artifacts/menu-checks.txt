@@ -1,0 +1,9 @@
+PASS Saved start screen blocks gameplay before Enter
+PASS Start screen prevents player movement, AI movement and bell use
+PASS Waiting at title does not count toward run time
+PASS Enter begins run and dismisses title
+PASS Run timer advances after starting
+PASS Pause displays controls and elemental help
+PASS Pause freezes gameplay and run timer
+PASS Escape resumes gameplay
+PASS Restart returns to title with clean timer
